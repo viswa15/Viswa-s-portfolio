@@ -32,6 +32,7 @@ All colors MUST be HSL.
     --radius: 0.75rem;
     
     /* Portfolio specific tokens */
+    --space-gradient: linear-gradient(140deg, hsl(224 76% 38%) 0%, hsl(250 58% 44%) 100%);
     --hero-gradient: linear-gradient(135deg, hsl(217 91% 60%) 0%, hsl(217 91% 70%) 100%);
     --card-gradient: linear-gradient(145deg, hsl(0 0% 100%) 0%, hsl(210 40% 98%) 100%);
     --glow-shadow: 0 10px 40px -10px hsl(217 91% 60% / 0.3);
@@ -58,6 +59,7 @@ All colors MUST be HSL.
 
   .dark {
     /* Dark Theme */
+    --space-gradient: linear-gradient(140deg, hsl(222 47% 11%) 0%, hsl(217 33% 22%) 100%);
     --background: 222.2 84% 4.9%;
     --foreground: 210 40% 98%;
     --card: 222.2 84% 6%;
@@ -89,6 +91,7 @@ All colors MUST be HSL.
 
   .creative {
     /* Creative Theme - Purple gradients */
+    --space-gradient: linear-gradient(140deg, hsl(271 81% 50%) 0%, hsl(330 81% 44%) 100%);
     --background: 0 0% 100%;
     --foreground: 222.2 84% 4.9%;
     --card: 0 0% 100%;
@@ -120,6 +123,7 @@ All colors MUST be HSL.
 
   .minimal {
     /* Minimal Theme - Green nature inspired */
+    --space-gradient: linear-gradient(140deg, hsl(161 94% 26%) 0%, hsl(178 70% 24%) 100%);
     --background: 0 0% 100%;
     --foreground: 222.2 84% 4.9%;
     --card: 0 0% 100%;

@@ -3,7 +3,7 @@ import { Button } from '@/components/ui/button';
 
 export function Hero() {
   return (
-    <section className="min-h-screen flex items-center justify-center bg-hero-gradient relative overflow-hidden">
+    <section className="min-h-[calc(100dvh-4.5rem)] lg:min-h-[calc(100dvh-1rem)] py-16 flex items-center justify-center bg-hero-gradient relative overflow-hidden">
       {/* Background decoration */}
       <div className="absolute inset-0 opacity-10"></div>
       
@@ -14,7 +14,7 @@ export function Hero() {
             <div className="relative group">
               <div className="absolute -inset-4 bg-white/20 rounded-full blur-lg group-hover:blur-xl transition-all duration-300"></div>
               <img
-                src="https://res.cloudinary.com/dgl0v7vwf/image/upload/v1753530190/me_cve22f.jpg"
+                src="https://res.cloudinary.com/dgl0v7vwf/image/upload/v1765378350/Screenshot_2025-12-10_202205_uygmt1.png"
                 alt="Profile"
                 className="relative w-32 h-32 rounded-full object-cover border-4 border-white/30 shadow-2xl group-hover:scale-105 transition-transform duration-300"
               />
@@ -27,7 +27,11 @@ export function Hero() {
           </h1>
           
           <h2 className="text-2xl md:text-3xl font-light mb-8 text-white/90">
-            Full Stack Developer
+            Full Stack Developer at Smarter Codes
+          </h2>
+
+          <h2 className="text-2xl md:text-3xl font-light mb-8 text-white/90">
+            Haryana, India
           </h2>
           
           <p className="text-lg md:text-xl text-white/80 max-w-2xl mx-auto mb-12 leading-relaxed">
@@ -38,7 +42,7 @@ export function Hero() {
           {/* CTA Buttons */}
           <div className="flex justify-center mb-12">
             <Button size="lg" variant="secondary" className="group" asChild>
-              <a href="https://drive.google.com/file/d/14Fp3TxYuNfm1hHFUGcpI8n_9yCbh8scb/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+              <a href="https://drive.google.com/file/d/1cCXklgIMhXTjxVbqZub4nIUU5UJ_uw4A/view?usp=sharing" target="_blank" rel="noopener noreferrer">
                 <Eye className="mr-2 h-5 w-5 group-hover:scale-110 transition-transform duration-200" />
                 View Resume
               </a>
@@ -73,7 +77,7 @@ export function Hero() {
       </div>
 
       {/* Scroll indicator */}
-      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+      <div className="absolute bottom-8 left-1/2 hidden -translate-x-1/2 transform animate-bounce md:block">
         <div className="w-6 h-10 border-2 border-white/30 rounded-full flex justify-center">
           <div className="w-1 h-3 bg-white/60 rounded-full mt-2 animate-pulse"></div>
         </div>
