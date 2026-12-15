@@ -67,6 +67,7 @@ export default {
 			backgroundImage: {
 				'hero-gradient': 'var(--hero-gradient)',
 				'card-gradient': 'var(--card-gradient)',
+				'space-gradient': 'var(--space-gradient)',
 			},
 			boxShadow: {
 				'glow': 'var(--glow-shadow)',

@@ -8,11 +8,27 @@
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="https://res.cloudinary.com/dgl0v7vwf/image/upload/v1753527295/Screenshot_2025-07-26_162436_zyukhu.png" />
     <link rel="shortcut icon" type="image/png" href="https://res.cloudinary.com/dgl0v7vwf/image/upload/v1753527295/Screenshot_2025-07-26_162436_zyukhu.png" />
-    <meta name="description" content="Lovable Generated Project" />
-    <meta name="author" content="Lovable" />
+    <meta name="description" content="Viswateja Tummala — Full Stack Developer. Projects, skills and contact." />
+    <meta name="author" content="Viswateja Tummala" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" />
+
+    <!-- Apply the saved space before first paint, so the frame doesn't flash the default color. -->
+    <script>
+      {
+        var space = 'dark'; // default; keep in step with DEFAULT_THEME in ThemeContext.tsx
+        try {
+          var saved = localStorage.getItem('portfolio-space');
+          if (saved === 'professional' || saved === 'dark' || saved === 'creative' || saved === 'minimal') space = saved;
+        } catch (e) {}
+        if (space !== 'professional') document.documentElement.classList.add(space);
+      }
+    </script>
 
     <meta property="og:title" content="Viswa's portfolio" />
-    <meta property="og:description" content="Lovable Generated Project" />
+    <meta property="og:description" content="Viswateja Tummala — Full Stack Developer. Projects, skills and contact." />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="https://res.cloudinary.com/dgl0v7vwf/image/upload/v1753527295/Screenshot_2025-07-26_162436_zyukhu.png" />
 

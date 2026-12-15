@@ -3,7 +3,7 @@ import { Button } from '@/components/ui/button';
 
 export function Hero() {
   return (
-    <section className="min-h-screen flex items-center justify-center bg-hero-gradient relative overflow-hidden">
+    <section className="min-h-[calc(100dvh-4.5rem)] lg:min-h-[calc(100dvh-1rem)] py-16 flex items-center justify-center bg-hero-gradient relative overflow-hidden">
       {/* Background decoration */}
       <div className="absolute inset-0 opacity-10"></div>
       
@@ -77,7 +77,7 @@ export function Hero() {
       </div>
 
       {/* Scroll indicator */}
-      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+      <div className="absolute bottom-8 left-1/2 hidden -translate-x-1/2 transform animate-bounce md:block">
         <div className="w-6 h-10 border-2 border-white/30 rounded-full flex justify-center">
           <div className="w-1 h-3 bg-white/60 rounded-full mt-2 animate-pulse"></div>
         </div>

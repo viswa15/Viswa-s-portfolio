@@ -1,4 +1,4 @@
-import { Navigation } from '@/components/Navigation';
+import { ArcShell } from '@/components/arc/ArcShell';
 import { Hero } from '@/components/Hero';
 import { About } from '@/components/About';
 import { Skills } from '@/components/Skills';
@@ -7,8 +7,7 @@ import { Contact } from '@/components/Contact';
 
 const Index = () => {
   return (
-    <div className="min-h-screen bg-background transition-colors duration-300">
-      <Navigation />
+    <ArcShell>
       <div id="home">
         <Hero />
       </div>
@@ -24,7 +23,7 @@ const Index = () => {
       <div id="contact">
         <Contact />
       </div>
-    </div>
+    </ArcShell>
   );
 };
 
