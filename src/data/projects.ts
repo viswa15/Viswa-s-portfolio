@@ -26,7 +26,7 @@ export const projects: Project[] = [
     technologies: ["React.jsx", "Google Gemini", "Postgres","Node.js","Express.js","Vercel", "Render"],
     github: "https://github.com/viswa15/resume-analyzer.git",
     live: "https://shortlist.viswa15.tech/",
-    image: "https://res.cloudinary.com/dgl0v7vwf/image/upload/v1757345891/Screenshot_2025-09-08_210657_uecgcz.png",
+    image: "https://res.cloudinary.com/dgl0v7vwf/image/upload/v1797347020/Screenshot_2026-12-15_203217_r2sb2g.png",
     category : "Full Stack"
   },
   {
