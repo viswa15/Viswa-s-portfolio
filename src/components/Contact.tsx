@@ -32,7 +32,7 @@ export function Contact() {
     {
       icon: <MapPin className="h-5 w-5" />,
       title: "Location",
-      value: "Guntur, Andhra Pradesh, India",
+      value: "Haryana, India",
       href: "#"
     }
   ];
