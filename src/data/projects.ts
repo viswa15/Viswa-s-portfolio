@@ -21,10 +21,10 @@ export const projects: Project[] = [
     category : "Frontend"
   },
   {
-    title: "Shortlist – AI Resume Analyzer",
-    description: "Built a full-stack web app using React, Node.js, Express, and PostgreSQL, integrated with the Gemini API to analyze resumes, extract key details, and provide AI-driven improvement suggestions.",
-    technologies: ["React.jsx", "Google Gemini", "Postgres","Node.js","Express.js","Vercel", "Render"],
-    github: "https://github.com/viswa15/resume-analyzer.git",
+    title: "Shortlist – AI Resume Analyzer & Job Search",
+    description: "A full-stack job-search workspace built around your resume. Gemini analyzes and rates the resume, then the app scores it against job descriptions, writes a tailored resume (exported as a PDF) and a cover letter, and runs a rule-based ATS check. It also finds live jobs ranked by fit, sends email alerts when new ones appear, and tracks applications. It has voice chat and a voice agent that moves around the app (ElevenLabs), a fallback chain across Gemini models and Groq so the AI keeps working when one model is overloaded, and an admin dashboard for monitoring failures, model usage and user feedback.",
+    technologies: ["React", "TypeScript", "TanStack Start", "Tailwind CSS", "Node.js", "Express.js", "PostgreSQL (Neon)", "pgvector", "Google Gemini", "Groq", "ElevenLabs", "Resend", "Jest", "Vercel", "Render"],
+    github: "https://github.com/viswa15/resume-analyzer",
     live: "https://shortlist.viswa15.tech/",
     image: "https://res.cloudinary.com/dgl0v7vwf/image/upload/v1797347020/Screenshot_2026-12-15_203217_r2sb2g.png",
     category : "Full Stack"
